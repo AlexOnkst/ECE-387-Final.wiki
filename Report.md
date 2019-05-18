@@ -1,10 +1,10 @@
-Introduction
+**Introduction**
 
 For my final individual project, I decided that I wanted to design a “smart bench-press,” wear a user can bench while also receiving various information from the bench press before, during, and after their workout. The idea stems from a personal issue that I sometimes have with bench presses when I am working out by myself. Sometimes I forget how many reps I’ve done, sometimes I catch myself favoring my right side rather than performing a well-balanced, proper rep, and I wanted to design something that could remedy these issues.
 
 Another reason I decided to take on this task was because it would allow me to explore a real-world application of my midterm chip, the Infrared Distance Sensor. I wanted to utilize what I had learned from the midterm chip and implement it into an actual complex embedded system, and the idea of using the IR sensor to detect reps on a bench press seemed like a perfect application. Throughout this report I will discuss my design process: what I wanted to do, what I was able to do, and what challenges I came across along the way.
 
-Project Proposal
+**Project Proposal**
 
 When brainstorming what I actually wanted to implement in this design, several different goals came to mind, which I discussed in my project proposal. The main goal was to have a bench press that could count my reps and tell the user when a rep was not properly balanced. Once these were successful, I wanted to see what other tasks I could have the bench press perform, which are listed below along with the original goals:
 •	Use 2 IR sensors (one above the other) to count reps
@@ -17,7 +17,7 @@ When brainstorming what I actually wanted to implement in this design, several d
 •	Implement an “emergency spotter” system that utilizes 2 linear actuators to protrude from the bench press for the user to place the bar if the bar has been under the bottom IR sensor for too long.
 As with most proposals, successfully implementing all of the things I wanted to do proved to be a little ambitious. Nevertheless, I wanted to see what aspects of this project I could accomplish with the time and resources that I had. The formal written proposal can be found in the Project Proposal page on the GitHub wiki.
 
-Design Process
+**Design Process**
 
 The first thing I needed to do for my project was to design a basic frame of a bench press that could also hold all of the components and wiring of my embedded system. Therefore, I made a simple PVC frame of what could be considered a typical bench press, and then placed a pegboard into the apparatus. I chose PVC for the frame because I felt that it was cheap and sturdy enough as a prototype, and the pegboard allowed for wires to and components to be connected with little to no hassle. I chose pegboard because I felt that it could be used to easily hide the wiring of the components out of sight while also allowing easy access to the wiring of each component. This frame can be seen below:
 
