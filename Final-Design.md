@@ -9,6 +9,7 @@ While the project overall was a success, there were a few things that I was unab
 
 
 Click below to watch the demo
+
 [![Alt text](https://img.youtube.com/vi/ZEcPLFcOcdM/0.jpg)](https://www.youtube.com/watch?v=ZEcPLFcOcdM)
 
 
