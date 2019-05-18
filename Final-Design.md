@@ -5,8 +5,10 @@ Below is the circuit design for the system. Note that two Arduinos were used, on
 ![image](https://user-images.githubusercontent.com/34255574/57967753-80ee4200-7930-11e9-95b5-d2b509643ff1.png)
 
 
-While the project overall was a success, there were a few things that I was unable to incorporate into the embedded system. I was unable to use the linear actuators to create an emergency spotter function, simply because I could not get my actuators to work properly. I also was unable to get the user input to work with the LCD, which then meant that I was unable to take the rep counter and convert a user-inputted rep weight and the rep counter to create some arbitrary "score."
+While the project overall was a success, there were a few things that I was unable to incorporate into the embedded system. I was unable to use the linear actuators to create an emergency spotter function, simply because I could not get my actuators to work properly. I also was unable to get the user input to work with the LCD, which then meant that I was unable to take the rep counter and convert a user-inputted rep weight and the rep counter to create some arbitrary "score." Nevertheless, the project succeeded in achieving its initial goals. A demo of this project can be seen below:
 
+
+Click below to watch the demo
 [![Alt text](https://img.youtube.com/vi/ZEcPLFcOcdM/0.jpg)](https://www.youtube.com/watch?v=ZEcPLFcOcdM)
 
 
