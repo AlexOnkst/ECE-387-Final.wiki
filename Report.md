@@ -47,3 +47,10 @@ The second condition was that the Arduino be restarted every time you wanted the
 Figure 4. Implementation of “proper rep performance” IR sensors.
 
 Also shown in Figure 4 is the LCD, which is placed in the top right of the pegboard. While this may seem like a strange spot since it can’t be observed from the user, this position was used for demo purposes, which is explained in the “Final Design” portion of the GitHub wiki. The LCD was successfully implemented into this embedded system.
+
+Once all of these components were successfully added to the embedded system, I did a demo video to show what the Smart Bench Press was capable of. This video can be watched below. Note that in the video I don’t discuss the drawbacks, and I feel that those can be discussed more properly via written explanations. This video shows that the project was a success, and that the initial goals of the project were accomplished.
+
+Demo Video:
+
+[![Alt text](https://img.youtube.com/vi/ZEcPLFcOcdM/0.jpg)](https://www.youtube.com/watch?v=ZEcPLFcOcdM)
+
