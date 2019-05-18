@@ -6,4 +6,6 @@ Please feel free to explore any of these pages listed to the right.
 
 Below is a demo of the Smart Bench Press
 
+[![Alt text](https://img.youtube.com/vi/ZEcPLFcOcdM/0.jpg)](https://www.youtube.com/watch?v=ZEcPLFcOcdM)
+
 
